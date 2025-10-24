@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "name": "Tiko",
+    "login": "444444",
+    "password": "$2b$10$3mEPgRu.F0VKJf0yrFw08.IS5mXLqcugyTOp24ZIFJKHJFS5NX6qa"
+  },
+  {
+    "id": 2,
+    "name": "Tiko",
+    "login": "5",
+    "password": "$2b$10$j.YDkhAkLYLtTMvLBqO1a.Z3orBei3Sij8NYwfYDGm8DXaEzrGeiG"
+  }
+]
